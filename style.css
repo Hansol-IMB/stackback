@@ -5,3 +5,5 @@
 
 .weight-result{border-top:1px solid #ffffff3b;margin-top:21px;padding-top:20px}.weight-result strong{font-size:36px;margin:8px 0 0}.weight-result[hidden]{display:none}
 
+.rail-edit{margin-left:9px;border:1px solid #cbd9e1;background:white;color:#34617b;border-radius:6px;padding:5px 9px;font-size:13px;cursor:pointer}dialog{border:0;border-radius:16px;padding:28px;width:min(400px,calc(100% - 32px));box-shadow:0 18px 55px #14243a38}dialog::backdrop{background:#10243a80}dialog h2{margin:0 0 8px}dialog p{margin-bottom:22px;font-size:14px}dialog label{margin-bottom:9px}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:22px}.dialog-actions button{border:1px solid #ccd9e1;background:white;border-radius:8px;padding:10px 16px;font-size:15px;cursor:pointer}.dialog-actions button[type=submit]{background:#123d59;color:white;border-color:#123d59}
+
