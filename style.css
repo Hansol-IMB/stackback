@@ -3,3 +3,5 @@
 
 .rail-field{margin-top:22px}.rail-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}.rail-heading label{margin:0}.rail-heading button{border:1px solid #b8cdd8;background:#fff;color:#123d59;border-radius:7px;padding:7px 12px;font-size:14px;font-weight:700;cursor:pointer}.rail-heading button[aria-pressed="true"]{background:#123d59;color:#fff}.input input:disabled{background:#f2f5f7;color:#627789}.rail-help{font-size:13px;margin-top:7px}
 
+.weight-result{border-top:1px solid #ffffff3b;margin-top:21px;padding-top:20px}.weight-result strong{font-size:36px;margin:8px 0 0}.weight-result[hidden]{display:none}
+
